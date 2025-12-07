@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/http//DmytroDobrovolsky.github.io/reactNavigation/static/css/main.86f481a1.css",
+    "main.js": "/http//DmytroDobrovolsky.github.io/reactNavigation/static/js/main.25052f97.js",
+    "index.html": "/http//DmytroDobrovolsky.github.io/reactNavigation/index.html",
+    "main.86f481a1.css.map": "/http//DmytroDobrovolsky.github.io/reactNavigation/static/css/main.86f481a1.css.map",
+    "main.25052f97.js.map": "/http//DmytroDobrovolsky.github.io/reactNavigation/static/js/main.25052f97.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86f481a1.css",
+    "static/js/main.25052f97.js"
+  ]
+}
