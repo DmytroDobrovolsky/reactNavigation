@@ -1,0 +1,50 @@
+.writePost {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  height: 700px;
+  justify-content: center;
+  align-items: center;
+  margin-left: 300px;
+}
+
+.fixedCont {
+  display: flex;
+  position: fixed;
+  flex-direction: column;
+  width: 600px;
+  height: 700px;
+  justify-content: center;
+  align-items: center;
+  margin-left: 100px;
+}
+
+.myPost {
+  width: 400px;
+  height: 530px;
+  border-radius: 15px;
+  padding: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  border: 1px solid #ccc;
+  background-color: #fffbe6;
+  text-align: left;
+  background-image: linear-gradient(to bottom, #ccc 1px, transparent 1px);
+  background-size: 100% 24px;
+}
+
+.writeH2 {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  margin-top: 25px;
+  font-style: italic;
+  font-size: 30px;
+  border: 1px solid whitesmoke;
+  border-top-right-radius: 40px;
+  border-bottom-left-radius: 40px;
+  padding: 10px;
+  width: 250px;
+  background-color: rgb(225, 214, 214);
+  color: rgba(104, 86, 86, 0.749);
+}

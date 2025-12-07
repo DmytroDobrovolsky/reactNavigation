@@ -1,0 +1,13 @@
+.regButCont {
+    margin-top: 5px;
+    display: flex;
+    width: 300px;
+    justify-content: end;
+    margin-left: 250px;
+}
+
+.regBtn {
+    height: 30px;
+    width: 50px;
+    border-radius: 5px;
+}

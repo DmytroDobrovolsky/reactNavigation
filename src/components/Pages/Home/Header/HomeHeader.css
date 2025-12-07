@@ -1,0 +1,23 @@
+.HomeHeader {
+    width: 100px;
+    height: 400px;
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    left: 0;
+    margin-left: 30px;
+    margin-top: 150px;
+}
+
+.buttonHeader {
+    display: flex;
+    flex-direction: column;
+    width: 100px;
+    height: 100px;
+    background-color: #7c8fbb;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+    padding-top: 4px;
+    color: azure;
+}

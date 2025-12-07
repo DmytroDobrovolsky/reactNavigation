@@ -1,0 +1,43 @@
+.header {
+  display: flex;
+  height: 100%;
+  border: 1.5px solid rgba(26, 21, 21, 0.93);
+  flex-direction: column;
+  background: #5F6F94;
+  padding-left: 20px;
+  position: fixed;
+  left: 0;
+  width: 150px;
+}
+
+.link {
+  background-color: #32407B;
+  color: whitesmoke;
+  width: 90px;
+  font-size: 19px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0.2px solid rgba(104, 168, 187, 0.93);
+  margin-top: 20px;
+  text-decoration: none;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.linkReg {
+  background-color: #32407B;
+  color: whitesmoke;
+  width: 90px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0.2px solid rgba(104, 168, 187, 0.93);
+  margin-top: 20px;
+  text-decoration: none;
+  padding: 15px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  border-radius: 15px;
+}

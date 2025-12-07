@@ -1,0 +1,31 @@
+.Registration {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.contForH1Icon {
+    display: flex;
+    flex-direction: row;
+    width: 500px;
+    justify-content: center;
+}
+
+.iconReg {
+    margin-top: 20px;
+    height: 50px !important;
+    width: 60px !important;
+    color: #5F6F94 !important;
+}
+
+.h1 {
+    font-size: 45px;
+    width: 250px;
+    height: 50px;
+    color: #fff;
+    margin-right: 95px;
+}
